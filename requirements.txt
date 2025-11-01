@@ -1,0 +1,8 @@
+torch>=1.13
+transformers>=4.20
+scikit-learn>=1.0
+numpy>=1.21
+tqdm
+matplotlib
+pandas
+sentencepiece
